@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EducaFuturo - Educação de Qualidade (ODS 4)</title>
+    <!-- Importação dos ícones oficiais do Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Ligação com o seu arquivo de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Barra de progresso de leitura no topo -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <h1><i class="bi bi-mortarboard-fill"></i> EducaFuturo</h1>
+            <p>Projeto educativo sobre Educação de Qualidade (ODS 4 da ONU)</p>
+            <nav>
+                <ul>
+                    <li><a href="#sobre"><i class="bi bi-info-circle"></i> Sobre o ODS 4</a></li>
+                    <li><a href="#pilares"><i class="bi bi-columns-gap"></i> Pilares</a></li>
+                    <li><a href="#metas"><i class="bi bi-table"></i> Metas Práticas</a></li>
+                    <li><a href="#autor"><i class="bi bi-person-badge"></i> Autor</a></li>
+                    <li><a href="#contato"><i class="bi bi-envelope-paper"></i> Participe</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Sobre -->
+        <section id="sobre" class="reveal">
+            <h2><i class="bi bi-globe-americas"></i> Por que a Educação de Qualidade é importante?</h2>
+            <p>
+                A <strong>Educação de Qualidade</strong> corresponde ao <strong>Objetivo de Desenvolvimento Sustentável número 4 (ODS 4)</strong> da Agenda 2030 da ONU. 
+                Seu propósito central é assegurar uma educação inclusiva, equitativa e de qualidade, promovendo oportunidades de aprendizagem ao longo da vida para todas as pessoas.
+            </p>
+            <div class="info-box">
+                <p>
+                    <i class="bi bi-lightbulb-fill"></i> <strong>Impacto Social:</strong> A educação é o motor para quebrar ciclos de pobreza, reduzir desigualdades sociais e de gênero, além de capacitar cidadãos para os desafios tecnológicos e ambientais do século XXI.
+                </p>
+            </div>
+
+            <!-- Botão Interativo com redirecionamento para o site oficial da ONU (ODS 4) -->
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="https://brasil.un.org/pt-br/sdgs/4" target="_blank" style="display: inline-block; background: var(--cor-secundaria); color: white; text-decoration: none; padding: 12px 24px; font-size: 1rem; font-weight: 600; border-radius: 30px; box-shadow: var(--sombra-suave); transition: transform 0.2s;">
+                    <i class="bi bi-box-arrow-up-right"></i> Saiba mais sobre o ODS 4 na ONU
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção Pilares Interativos -->
+        <section id="pilares" class="reveal">
+            <h2><i class="bi bi-layers-fill"></i> Pilares Essenciais (Clique para expandir)</h2>
+            <p class="section-subtitle">Explore os quatro fundamentos necessários para transformar o ensino:</p>
+
+            <div class="cards-grid">
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="card-title"><i class="bi bi-people-fill"></i> 1. Acesso Inclusivo</span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </div>
+                    <p class="card-summary">Oportunidades educacionais para todos, sem qualquer forma de exclusão.</p>
+                    <div class="card-details">
+                        Envolve garantir acessibilidade física e digital para pessoas com deficiência, eliminar barreiras socioeconômicas e promover a igualdade de acesso desde a primeira infância até o ensino superior.
+                    </div>
+                </div>
+
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="card-title"><i class="bi bi-award-fill"></i> 2. Valorização Docente</span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </div>
+                    <p class="card-summary">Formação contínua, condições dignas e apoio pedagógico aos professores.</p>
+                    <div class="card-details">
+                        Professores bem preparados e valorizados são o fator mais decisivo para o aprendizado. Isso exige capacitação em metodologias ativas, planos de carreira justos e suporte emocional.
+                    </div>
+                </div>
+
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="card-title"><i class="bi bi-building-check"></i> 3. Infraestrutura Escolar</span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </div>
+                    <p class="card-summary">Ambientes seguros, acolhedores e equipados com recursos modernos.</p>
+                    <div class="card-details">
+                        Inclui saneamento básico, bibliotecas vivas, laboratórios de ciências, acesso à internet de qualidade e espaços livres de violência ou discriminação.
+                    </div>
+                </div>
+
+                <div class="card" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="card-title"><i class="bi bi-cpu-fill"></i> 4. Pensamento Crítico</span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </div>
+                    <p class="card-summary">Resolução de problemas reais, letramento digital e cidadania ativa.</p>
+                    <div class="card-details">
+                        Vai além da memorização: prepara os estudantes para analisar informações criticamente, colaborar em equipe, inovar com ética e atuar pela sustentabilidade.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Tabela com Filtro -->
+        <section id="metas" class="reveal">
+            <h2><i class="bi bi-clipboard2-data-fill"></i> Resumo de Metas e Impacto</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filtrarTabela('todos', this)">Todos</button>
+                <button class="filter-btn" onclick="filtrarTabela('inclusao', this)">Inclusão</button>
+                <button class="filter-btn" onclick="filtrarTabela('qualidade', this)">Qualidade</button>
+                <button class="filter-btn" onclick="filtrarTabela('futuro', this)">Futuro</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Eixo</th>
+                        <th>Foco Principal</th>
+                        <th>Meta Prática (ODS 4)</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-corpo">
+                    <tr data-categoria="inclusao">
+                        <td><strong><i class="bi bi-universal-access"></i> Inclusão</strong></td>
+                        <td>Reduzir desigualdades no acesso ao ensino</td>
+                        <td>Garantir ensino primário e secundário gratuito e equitativo para todos.</td>
+                    </tr>
+                    <tr data-categoria="qualidade">
+                        <td><strong><i class="bi bi-book-half"></i> Qualidade</strong></td>
+                        <td>Melhorar a aprendizagem e o ensino</td>
+                        <td>Assegurar alfabetização plena e proficiência em matemática e ciências.</td>
+                    </tr>
+                    <tr data-categoria="futuro">
+                        <td><strong><i class="bi bi-rocket-takeoff-fill"></i> Futuro</strong></td>
+                        <td>Preparar cidadãos para a vida e o trabalho</td>
+                        <td>Ampliar habilidades técnicas, profissionais e cultura de sustentabilidade.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Seção Sobre o Autor e Como o Projeto Foi Feito -->
+        <section id="autor" class="reveal">
+            <h2><i class="bi bi-person-bounding-box"></i> Desenvolvedor do Projeto</h2>
+            <div class="autor-container" style="display: flex; flex-wrap: wrap; gap: 25px; align-items: center; margin-top: 20px;">
+                <div class="autor-foto" style="flex: 1; min-width: 200px; text-align: center;">
+                    <img src="imgens/WhatsApp Image 2026-11-30 at 14.33.00.jpeg" alt="Matheus Silva Sales" style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid var(--cor-secundaria); box-shadow: var(--sombra-suave);">
+                </div>
+                <div class="autor-info" style="flex: 2; min-width: 280px;">
+                    <h3 style="color: var(--cor-primaria); margin-bottom: 10px;">Escrito e Desenvolvido por Matheus Silva Sales</h3>
+                    <p style="margin-bottom: 12px;">
+                        <strong>Como o projeto foi feito:</strong> Este site foi construído estruturando códigos limpos e modernos em <strong>HTML5</strong> para a organização semântica do conteúdo, <strong>CSS3</strong> para estilização avançada (como variáveis de cores, grelhas responsivas e sombras suaves) e <strong>JavaScript</strong> para adicionar interatividade dinâmica, como cartões expansíveis, filtros em tabelas e validações de formulário.
+                    </p>
+                    <p style="font-size: 0.95rem; color: #5a6c7d;">
+                        <i class="bi bi-check2-circle" style="color: var(--cor-destaque);"></i> Foco total na acessibilidade, design responsivo e conscientização sobre a Educação de Qualidade (ODS 4).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato Interativa -->
+        <section id="contato" class="reveal">
+            <h2><i class="bi bi-chat-dots-fill"></i> Participe da Iniciativa</h2>
+            <p class="section-subtitle">Envie sua ideia ou sugestão para fortalecer a educação na sua comunidade:</p>
+
+            <form id="form-contato" novalidate>
+                <div class="form-group">
+                    <label for="nome"><i class="bi bi-person"></i> Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                    <small class="error-msg" id="erro-nome">Por favor, insira pelo menos 3 caracteres.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="bi bi-envelope"></i> E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                    <small class="error-msg" id="erro-email">Insira um endereço de e-mail válido.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem"><i class="bi bi-pencil-square"></i> Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" maxlength="300" placeholder="Escreva sua proposta..." required></textarea>
+                    <div class="char-counter"><span id="contador">0</span>/300 caracteres</div>
+                    <small class="error-msg" id="erro-mensagem">A mensagem precisa ter pelo menos 10 caracteres.</small>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="bi bi-send-fill"></i> Enviar Contribuição
+                </button>
+            </form>
+
+            <!-- Cartão de confirmação após envio -->
+            <div id="mensagem-sucesso" class="success-box hidden">
+                <i class="bi bi-check-circle-fill"></i>
+                <h3>Obrigado pela participação, <span id="nome-usuario"></span>!</h3>
+                <p>Sua mensagem foi registrada com sucesso no projeto EducaFuturo.</p>
+                <button type="button" class="btn-reset" onclick="resetarFormulario()">Enviar nova mensagem</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botão flutuante para voltar ao topo -->
+    <button id="btn-topo" title="Voltar ao topo" onclick="voltarAoTopo()">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <footer>
+        <p><i class="bi bi-code-slash"></i> EducaFuturo — Desenvolvido com dedicação por Matheus Silva Sales.</p>
+    </footer>
+
+    <!-- Ligação com o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
